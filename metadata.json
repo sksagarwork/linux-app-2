@@ -1,0 +1,6 @@
+{
+  "name": "Vice Cyber-Drive",
+  "description": "A high-intensity, synthwave-styled cybersecurity and Linux command flashcard training simulator set in GTA 6's Leonida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
